@@ -1,0 +1,136 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main webpage */
+body {
+    font-family: Arial, sans-serif;
+    background: #151515;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Calculator container */
+.calculator {
+    background: #242424;
+
+    padding: 25px;
+    border-radius: 20px;
+
+    width: 340px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Calculator heading */
+.calculator h2 {
+    color: white;
+    text-align: center;
+
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Display screen */
+#display {
+    width: 100%;
+    height: 70px;
+
+    background: #111;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+    padding: 15px;
+
+    font-size: 30px;
+    text-align: right;
+    outline: none;
+}
+
+/* Button layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* All buttons */
+.buttons button {
+    height: 60px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #383838;
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.buttons button:hover {
+    background: #555;
+    transform: scale(1.05);
+}
+
+/* Operator buttons */
+.buttons .operator {
+    background: #ff9500;
+    color: white;
+}
+
+.buttons .operator:hover {
+    background: #e68600;
+}
+
+/* Clear button */
+.buttons .clear {
+    background: #e74c3c;
+}
+
+/* Equal button */
+.buttons .equal {
+    background: #27ae60;
+}
+
+.buttons .equal:hover {
+    background: #219150;
+}
+
+/* Mobile responsive design */
+@media (max-width: 400px) {
+
+    .calculator {
+        width: 90%;
+        padding: 18px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        height: 55px;
+        font-size: 18px;
+    }
+
+    #display {
+        font-size: 25px;
+    }
+}
